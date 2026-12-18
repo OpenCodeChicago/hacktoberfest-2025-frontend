@@ -62,7 +62,7 @@
   "dependencies": {
     "@hookform/resolvers": "^5.9.2",
     "@reduxjs/toolkit": "^2.16.0",
-    "@sentry/react": "^10.78.0",
+    "@sentry/react": "^10.78.1",
     "axios": "^1.21.1",
     "dompurify": "^3.5.1",
     "framer-motion": "^12.43.0",
